@@ -1,0 +1,173 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pricing Plans</title>
+
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="pricing-section">
+
+        <!-- Heading -->
+        <p class="eyebrow">SIMPLE, TRANSPARENT PRICING</p>
+
+        <h1>Choose the right plan for you</h1>
+
+        <p class="subtitle">
+            Start small and upgrade whenever you need.
+        </p>
+
+        <!-- Monthly and Yearly Toggle -->
+        <div class="billing-toggle">
+
+            <button id="monthly"
+                class="toggle-button active"
+                aria-pressed="true">
+                Monthly
+            </button>
+
+            <button id="yearly"
+                class="toggle-button"
+                aria-pressed="false">
+                Yearly
+                <span class="save-label">Save 20%</span>
+            </button>
+
+        </div>
+
+        <!-- Pricing Cards -->
+        <section class="plans">
+
+            <!-- Starter Plan -->
+            <article class="plan-card">
+
+                <h2>Starter</h2>
+
+                <p class="plan-description">
+                    For individuals getting started.
+                </p>
+
+                <p class="price">
+                    <span class="currency">₹</span>
+                    <span class="amount"
+                        data-monthly="199"
+                        data-yearly="1910">199</span>
+                    <span class="unit">/ month</span>
+                </p>
+
+                <a class="cta secondary"
+                    href="mailto:hello@example.com?subject=Starter%20plan">
+                    Get Started
+                </a>
+
+                <p class="features-heading">
+                    What's included
+                </p>
+
+                <ul>
+                    <li>1 user account</li>
+                    <li>Basic task management</li>
+                    <li>5 GB cloud storage</li>
+                    <li>Email support</li>
+                    <li>Basic reports</li>
+                </ul>
+
+            </article>
+
+            <!-- Pro Plan -->
+            <article class="plan-card popular">
+
+                <div class="popular-ribbon">
+                    MOST POPULAR
+                </div>
+
+                <h2>Pro</h2>
+
+                <p class="plan-description">
+                    For people who need more tools.
+                </p>
+
+                <p class="price">
+                    <span class="currency">₹</span>
+                    <span class="amount"
+                        data-monthly="499"
+                        data-yearly="4790">499</span>
+                    <span class="unit">/ month</span>
+                </p>
+
+                <a class="cta primary"
+                    href="mailto:hello@example.com?subject=Pro%20plan">
+                    Get Started
+                </a>
+
+                <p class="features-heading">
+                    What's included
+                </p>
+
+                <ul>
+                    <li>5 user accounts</li>
+                    <li>Advanced task management</li>
+                    <li>50 GB cloud storage</li>
+                    <li>Priority email support</li>
+                    <li>Advanced reports</li>
+                </ul>
+
+            </article>
+
+            <!-- Team Plan -->
+            <article class="plan-card">
+
+                <h2>Team</h2>
+
+                <p class="plan-description">
+                    For teams working together.
+                </p>
+
+                <p class="price">
+                    <span class="currency">₹</span>
+                    <span class="amount"
+                        data-monthly="999"
+                        data-yearly="9590">999</span>
+                    <span class="unit">/ month</span>
+                </p>
+
+                <a class="cta secondary"
+                    href="mailto:hello@example.com?subject=Team%20plan">
+                    Get Started
+                </a>
+
+                <p class="features-heading">
+                    What's included
+                </p>
+
+                <ul>
+                    <li>Unlimited user accounts</li>
+                    <li>Team collaboration tools</li>
+                    <li>200 GB cloud storage</li>
+                    <li>Priority support</li>
+                    <li>Team performance reports</li>
+                </ul>
+
+            </article>
+
+        </section>
+
+        <p class="note">
+            Prices are sample prices for this demonstration project.
+        </p>
+
+    </main>
+
+    <!-- Connect JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+</html>

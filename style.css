@@ -1,0 +1,258 @@
+
+/* GENERAL SETTINGS */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fc;
+    color: #17233f;
+    line-height: 1.5;
+}
+
+/* MAIN SECTION */
+.pricing-section {
+    width: min(1100px, 92%);
+    margin: 0 auto;
+    padding: 65px 0;
+    text-align: center;
+}
+
+/* HEADING */
+.eyebrow {
+    color: #5369d9;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+h1 {
+    font-size: clamp(30px, 5vw, 44px);
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #68738a;
+    margin-bottom: 28px;
+}
+
+/* BILLING TOGGLE */
+.billing-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px;
+    margin-bottom: 42px;
+    background: #e8ecf6;
+    border-radius: 999px;
+}
+
+.toggle-button {
+    border: 0;
+    background: transparent;
+    color: #526078;
+    padding: 10px 17px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.toggle-button.active {
+    background: #ffffff;
+    color: #263caa;
+    box-shadow: 0 2px 8px rgba(25, 40, 80, 0.10);
+}
+
+.save-label {
+    color: #16845b;
+    font-size: 11px;
+    margin-left: 4px;
+}
+
+/* PRICING CARDS LAYOUT */
+.plans {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    align-items: stretch;
+    text-align: left;
+}
+
+/* INDIVIDUAL CARD */
+.plan-card {
+    position: relative;
+    background: #ffffff;
+    border: 1px solid #e3e8f2;
+    border-radius: 18px;
+    padding: 30px 25px;
+    box-shadow: 0 8px 25px rgba(30, 48, 90, 0.06);
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+    overflow: hidden;
+}
+
+/* HOVER EFFECT */
+.plan-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 32px rgba(15, 23, 42, 0.15);
+}
+
+/* POPULAR PLAN */
+.plan-card.popular {
+    border: 2px solid #5369d9;
+}
+
+.popular-ribbon {
+    position: absolute;
+    top: 17px;
+    right: -34px;
+    width: 140px;
+    padding: 6px 0;
+    background: #5369d9;
+    color: #ffffff;
+    text-align: center;
+    font-size: 9px;
+    font-weight: 700;
+    transform: rotate(40deg);
+}
+
+/* PLAN DETAILS */
+.plan-card h2 {
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.plan-description {
+    color: #778198;
+    font-size: 13px;
+    min-height: 40px;
+}
+
+/* PRICE */
+.price {
+    display: flex;
+    align-items: baseline;
+    gap: 3px;
+    margin: 22px 0;
+}
+
+.currency {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.amount {
+    font-size: 38px;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+.unit {
+    color: #7b8498;
+    font-size: 12px;
+}
+
+/* BUTTONS */
+.cta {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border-radius: 9px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14px;
+    transition: background 0.2s ease;
+}
+
+.cta.primary {
+    background: #5369d9;
+    color: #ffffff;
+}
+
+.cta.primary:hover {
+    background: #4055c2;
+}
+
+.cta.secondary {
+    border: 1px solid #5369d9;
+    color: #4055c2;
+}
+
+.cta.secondary:hover {
+    background: #f0f2ff;
+}
+
+/* FEATURES */
+.features-heading {
+    margin: 25px 0 12px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    color: #59657b;
+    font-size: 13px;
+    margin: 10px 0;
+}
+
+li::before {
+    content: "✓";
+    color: #16845b;
+    font-weight: 700;
+    margin-right: 9px;
+}
+
+/* FOOTER NOTE */
+.note {
+    margin-top: 28px;
+    color: #8a93a5;
+    font-size: 12px;
+}
+
+/* KEYBOARD ACCESSIBILITY */
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #f0a43a;
+    outline-offset: 3px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 800px) {
+
+    .plans {
+        grid-template-columns: 1fr;
+        max-width: 480px;
+        margin: 0 auto;
+    }
+
+    .plan-card.popular {
+        order: -1;
+    }
+
+    .pricing-section {
+        padding: 45px 0;
+    }
+}
+
+/* REDUCED MOTION */
+@media (prefers-reduced-motion: reduce) {
+
+    .plan-card,
+    .cta {
+        transition: none;
+    }
+
+    .plan-card:hover {
+        transform: none;
+    }
+}
